@@ -1,0 +1,11 @@
+targets:
+  $default:
+    builders:
+      injectable_generator:injectable_builder:
+        options:
+          auto_register: true
+          class_name_pattern: "Service$|Repository$|Bloc$"
+      injectable_generator:injectable_config_builder:
+        options:
+          auto_register: true
+          class_name_pattern: "Service$|Repository$|Bloc$" 

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027912819429",
+    "project_id": "ai-todo-list-app---flutter",
+    "storage_bucket": "ai-todo-list-app---flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027912819429:android:f0b1785ca77dd1772aaa0c",
+        "android_client_info": {
+          "package_name": "com.ainotepad.ai_note_pad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrdCRNO8vTNyxE8-t1cPOOxmm49Qbhn8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
